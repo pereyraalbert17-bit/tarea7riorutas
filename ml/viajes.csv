@@ -1,0 +1,421 @@
+origen,destino,tipo_embarcacion,sentido,temporada,distancia_km,duracion_horas
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.9
+Iquitos,Nauta,lancha,surcada,vaciante,100,13.03
+Iquitos,Contamana,lancha,surcada,creciente,580,81.67
+Iquitos,Requena,rapido,surcada,creciente,160,6.97
+Pevas,Iquitos,lancha,surcada,creciente,300,43.67
+Iquitos,Pevas,lancha,bajada,creciente,300,30.75
+Santa Rosa,Iquitos,rapido,surcada,creciente,420,13.87
+Iquitos,Nauta,rapido,surcada,vaciante,100,4.23
+Iquitos,Yurimaguas,lancha,surcada,vaciante,720,82.98
+Iquitos,Nauta,lancha,surcada,vaciante,100,12.87
+Iquitos,Requena,rapido,surcada,vaciante,160,5.48
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,22.4
+Iquitos,Nauta,lancha,surcada,vaciante,100,13.3
+Requena,Iquitos,lancha,bajada,vaciante,160,15.3
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.2
+Iquitos,Yurimaguas,ferry,surcada,creciente,720,61.05
+Iquitos,Requena,rapido,surcada,creciente,160,6.35
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,41.27
+Pevas,Iquitos,rapido,surcada,creciente,300,11.78
+Iquitos,Nauta,lancha,surcada,creciente,100,13.6
+Pevas,Iquitos,rapido,surcada,vaciante,300,9.22
+Iquitos,Pevas,lancha,bajada,vaciante,300,29.23
+Contamana,Iquitos,lancha,bajada,vaciante,580,48.13
+Iquitos,Requena,lancha,surcada,creciente,160,21.62
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,24.78
+Contamana,Iquitos,lancha,bajada,vaciante,580,54.13
+Iquitos,Nauta,rapido,surcada,vaciante,100,4.87
+Iquitos,Nauta,rapido,surcada,vaciante,100,3.72
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,59.57
+Iquitos,Indiana,lancha,bajada,creciente,40,8.63
+Pevas,Iquitos,rapido,surcada,creciente,300,10.7
+Pevas,Iquitos,lancha,surcada,vaciante,300,39.2
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,26.38
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,32.8
+Contamana,Iquitos,rapido,bajada,creciente,580,16.45
+Iquitos,Yurimaguas,ferry,surcada,creciente,720,51.07
+Iquitos,Santa Rosa,lancha,bajada,creciente,420,34.85
+Iquitos,Indiana,lancha,bajada,creciente,40,4.63
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,53.02
+Yurimaguas,Iquitos,ferry,bajada,creciente,720,39.22
+Iquitos,Pevas,lancha,bajada,creciente,300,30.33
+Nauta,Iquitos,lancha,bajada,vaciante,100,10.43
+Iquitos,Requena,rapido,surcada,creciente,160,7.03
+Iquitos,Contamana,lancha,surcada,creciente,580,80.47
+Nauta,Iquitos,lancha,bajada,vaciante,100,11.12
+Iquitos,Requena,rapido,surcada,creciente,160,5.92
+Iquitos,Nauta,rapido,surcada,vaciante,100,4.03
+Iquitos,Contamana,lancha,surcada,creciente,580,74.9
+Indiana,Iquitos,lancha,surcada,vaciante,40,7.4
+Iquitos,Contamana,rapido,surcada,vaciante,580,22.73
+Iquitos,Contamana,rapido,surcada,vaciante,580,21.17
+Requena,Iquitos,lancha,bajada,vaciante,160,17.18
+Requena,Iquitos,rapido,bajada,vaciante,160,5.22
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,26.4
+Indiana,Iquitos,lancha,surcada,creciente,40,6.68
+Iquitos,Indiana,lancha,bajada,vaciante,40,11.62
+Iquitos,Requena,lancha,surcada,creciente,160,20.82
+Pevas,Iquitos,lancha,surcada,vaciante,300,38.72
+Iquitos,Requena,lancha,surcada,vaciante,160,19.62
+Contamana,Iquitos,rapido,bajada,creciente,580,15.67
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,30.35
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.32
+Iquitos,Yurimaguas,ferry,surcada,creciente,720,58.8
+Iquitos,Pevas,lancha,bajada,vaciante,300,29.33
+Santa Rosa,Iquitos,lancha,surcada,vaciante,420,48.98
+Iquitos,Pevas,rapido,bajada,vaciante,300,9.55
+Iquitos,Requena,rapido,surcada,vaciante,160,6.08
+Iquitos,Nauta,lancha,surcada,creciente,100,15.23
+Contamana,Iquitos,lancha,bajada,creciente,580,51.47
+Requena,Iquitos,rapido,bajada,vaciante,160,5.95
+Requena,Iquitos,lancha,bajada,creciente,160,14.43
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,24.63
+Iquitos,Santa Rosa,rapido,bajada,creciente,420,10.72
+Contamana,Iquitos,lancha,bajada,vaciante,580,51.9
+Indiana,Iquitos,lancha,surcada,creciente,40,6.22
+Contamana,Iquitos,rapido,bajada,creciente,580,15.57
+Santa Rosa,Iquitos,rapido,surcada,vaciante,420,16.1
+Yurimaguas,Iquitos,lancha,bajada,vaciante,720,64.5
+Requena,Iquitos,rapido,bajada,creciente,160,5.33
+Requena,Iquitos,rapido,bajada,creciente,160,5.5
+Iquitos,Yurimaguas,ferry,surcada,creciente,720,52.72
+Requena,Iquitos,rapido,bajada,creciente,160,4.83
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,39.37
+Santa Rosa,Iquitos,rapido,surcada,vaciante,420,15.3
+Contamana,Iquitos,rapido,bajada,creciente,580,14.75
+Iquitos,Requena,rapido,surcada,creciente,160,5.95
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,31.18
+Yurimaguas,Iquitos,rapido,bajada,creciente,720,19.17
+Iquitos,Nauta,rapido,surcada,vaciante,100,3.75
+Nauta,Iquitos,lancha,bajada,creciente,100,10.03
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.52
+Iquitos,Indiana,lancha,bajada,vaciante,40,4.75
+Pevas,Iquitos,rapido,surcada,creciente,300,10.52
+Iquitos,Yurimaguas,lancha,surcada,vaciante,720,94.0
+Nauta,Iquitos,lancha,bajada,creciente,100,10.95
+Contamana,Iquitos,rapido,bajada,vaciante,580,18.37
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,30.6
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,19.53
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,36.47
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,51.95
+Iquitos,Nauta,lancha,surcada,creciente,100,16.03
+Pevas,Iquitos,lancha,surcada,creciente,300,40.33
+Iquitos,Pevas,lancha,bajada,creciente,300,23.77
+Yurimaguas,Iquitos,rapido,bajada,creciente,720,20.22
+Requena,Iquitos,rapido,bajada,vaciante,160,5.07
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.05
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.37
+Yurimaguas,Iquitos,lancha,bajada,vaciante,720,58.82
+Yurimaguas,Iquitos,lancha,bajada,vaciante,720,68.72
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,23.2
+Iquitos,Santa Rosa,rapido,bajada,creciente,420,12.73
+Requena,Iquitos,rapido,bajada,creciente,160,4.88
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,20.8
+Requena,Iquitos,lancha,bajada,vaciante,160,16.3
+Santa Rosa,Iquitos,rapido,surcada,creciente,420,16.05
+Iquitos,Santa Rosa,rapido,bajada,vaciante,420,14.03
+Iquitos,Contamana,lancha,surcada,vaciante,580,83.72
+Indiana,Iquitos,lancha,surcada,creciente,40,7.6
+Iquitos,Indiana,lancha,bajada,vaciante,40,4.7
+Iquitos,Requena,lancha,surcada,creciente,160,21.6
+Iquitos,Pevas,rapido,bajada,creciente,300,8.47
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,20.92
+Iquitos,Pevas,rapido,bajada,vaciante,300,8.78
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,22.5
+Iquitos,Nauta,lancha,surcada,vaciante,100,14.32
+Contamana,Iquitos,lancha,bajada,creciente,580,53.95
+Iquitos,Nauta,lancha,surcada,vaciante,100,14.12
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,21.97
+Iquitos,Santa Rosa,rapido,bajada,vaciante,420,12.65
+Iquitos,Santa Rosa,lancha,bajada,vaciante,420,34.48
+Iquitos,Contamana,lancha,surcada,vaciante,580,68.63
+Nauta,Iquitos,lancha,bajada,vaciante,100,10.35
+Iquitos,Santa Rosa,rapido,bajada,vaciante,420,14.75
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,21.8
+Iquitos,Nauta,rapido,surcada,vaciante,100,4.57
+Iquitos,Yurimaguas,rapido,surcada,vaciante,720,25.92
+Nauta,Iquitos,lancha,bajada,creciente,100,9.57
+Iquitos,Pevas,rapido,bajada,vaciante,300,9.42
+Iquitos,Pevas,rapido,bajada,vaciante,300,12.67
+Nauta,Iquitos,rapido,bajada,creciente,100,3.68
+Iquitos,Yurimaguas,rapido,surcada,vaciante,720,23.73
+Iquitos,Yurimaguas,ferry,surcada,vaciante,720,58.92
+Requena,Iquitos,rapido,bajada,vaciante,160,5.87
+Iquitos,Santa Rosa,rapido,bajada,vaciante,420,12.55
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,91.2
+Requena,Iquitos,lancha,bajada,vaciante,160,15.38
+Yurimaguas,Iquitos,rapido,bajada,creciente,720,19.27
+Pevas,Iquitos,lancha,surcada,creciente,300,40.87
+Requena,Iquitos,lancha,bajada,vaciante,160,16.2
+Contamana,Iquitos,lancha,bajada,vaciante,580,53.12
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,33.58
+Indiana,Iquitos,lancha,surcada,creciente,40,7.15
+Yurimaguas,Iquitos,lancha,bajada,creciente,720,57.8
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,20.68
+Nauta,Iquitos,rapido,bajada,creciente,100,3.4
+Iquitos,Requena,rapido,surcada,creciente,160,7.07
+Contamana,Iquitos,lancha,bajada,vaciante,580,58.58
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,39.78
+Iquitos,Requena,rapido,surcada,vaciante,160,5.85
+Iquitos,Requena,rapido,surcada,vaciante,160,5.78
+Nauta,Iquitos,lancha,bajada,vaciante,100,10.73
+Iquitos,Indiana,lancha,bajada,vaciante,40,4.97
+Iquitos,Requena,rapido,surcada,vaciante,160,6.98
+Santa Rosa,Iquitos,rapido,surcada,creciente,420,15.93
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,61.63
+Nauta,Iquitos,lancha,bajada,vaciante,100,9.88
+Iquitos,Requena,rapido,surcada,creciente,160,6.08
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.18
+Requena,Iquitos,lancha,bajada,creciente,160,13.25
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.23
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,20.92
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,40.05
+Iquitos,Yurimaguas,rapido,surcada,vaciante,720,25.55
+Pevas,Iquitos,rapido,surcada,vaciante,300,11.25
+Pevas,Iquitos,rapido,surcada,vaciante,300,11.17
+Requena,Iquitos,lancha,bajada,vaciante,160,15.18
+Iquitos,Nauta,rapido,surcada,vaciante,100,4.08
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,88.88
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,101.77
+Iquitos,Yurimaguas,rapido,surcada,vaciante,720,23.03
+Pevas,Iquitos,lancha,surcada,vaciante,300,42.0
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.48
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,40.35
+Iquitos,Nauta,rapido,surcada,vaciante,100,4.23
+Contamana,Iquitos,rapido,bajada,creciente,580,15.18
+Contamana,Iquitos,lancha,bajada,vaciante,580,49.67
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,62.25
+Requena,Iquitos,rapido,bajada,vaciante,160,6.08
+Requena,Iquitos,lancha,bajada,creciente,160,15.13
+Yurimaguas,Iquitos,lancha,bajada,vaciante,720,64.78
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,102.28
+Iquitos,Contamana,lancha,surcada,vaciante,580,68.3
+Requena,Iquitos,rapido,bajada,vaciante,160,5.72
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,23.43
+Yurimaguas,Iquitos,lancha,bajada,creciente,720,65.13
+Santa Rosa,Iquitos,lancha,surcada,vaciante,420,52.9
+Iquitos,Yurimaguas,ferry,surcada,vaciante,720,54.5
+Nauta,Iquitos,lancha,bajada,vaciante,100,10.87
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,37.98
+Iquitos,Santa Rosa,lancha,bajada,creciente,420,33.62
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,37.23
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,24.28
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,54.85
+Iquitos,Requena,lancha,surcada,creciente,160,23.0
+Iquitos,Yurimaguas,rapido,surcada,creciente,720,28.72
+Requena,Iquitos,lancha,bajada,creciente,160,14.62
+Contamana,Iquitos,rapido,bajada,creciente,580,16.85
+Nauta,Iquitos,lancha,bajada,vaciante,100,13.9
+Contamana,Iquitos,rapido,bajada,creciente,580,16.05
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,29.27
+Requena,Iquitos,rapido,bajada,vaciante,160,5.17
+Pevas,Iquitos,rapido,surcada,creciente,300,11.35
+Yurimaguas,Iquitos,lancha,bajada,vaciante,720,55.77
+Iquitos,Yurimaguas,lancha,surcada,vaciante,720,94.68
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,24.38
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,31.0
+Iquitos,Yurimaguas,ferry,surcada,vaciante,720,52.72
+Pevas,Iquitos,lancha,surcada,vaciante,300,37.9
+Iquitos,Requena,lancha,surcada,vaciante,160,19.38
+Iquitos,Contamana,lancha,surcada,creciente,580,78.72
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,29.27
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,45.02
+Iquitos,Yurimaguas,ferry,surcada,creciente,720,55.12
+Pevas,Iquitos,lancha,surcada,creciente,300,42.67
+Nauta,Iquitos,lancha,bajada,vaciante,100,11.87
+Yurimaguas,Iquitos,ferry,bajada,creciente,720,40.92
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,22.35
+Santa Rosa,Iquitos,lancha,surcada,vaciante,420,49.08
+Iquitos,Requena,lancha,surcada,vaciante,160,19.95
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,36.28
+Nauta,Iquitos,lancha,bajada,vaciante,100,9.95
+Requena,Iquitos,lancha,bajada,vaciante,160,17.13
+Iquitos,Indiana,lancha,bajada,creciente,40,4.55
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.92
+Iquitos,Requena,rapido,surcada,vaciante,160,6.82
+Nauta,Iquitos,rapido,bajada,creciente,100,2.87
+Iquitos,Santa Rosa,rapido,bajada,vaciante,420,13.63
+Requena,Iquitos,rapido,bajada,vaciante,160,5.4
+Yurimaguas,Iquitos,ferry,bajada,creciente,720,41.23
+Iquitos,Indiana,lancha,bajada,creciente,40,4.5
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,101.82
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,44.33
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,21.12
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,24.48
+Requena,Iquitos,lancha,bajada,creciente,160,15.52
+Iquitos,Pevas,lancha,bajada,vaciante,300,30.95
+Iquitos,Requena,rapido,surcada,vaciante,160,5.68
+Contamana,Iquitos,rapido,bajada,creciente,580,16.23
+Indiana,Iquitos,lancha,surcada,creciente,40,6.53
+Iquitos,Contamana,lancha,surcada,vaciante,580,84.77
+Contamana,Iquitos,lancha,bajada,creciente,580,52.4
+Pevas,Iquitos,lancha,surcada,creciente,300,40.45
+Nauta,Iquitos,lancha,bajada,vaciante,100,10.47
+Yurimaguas,Iquitos,lancha,bajada,creciente,720,61.42
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,29.27
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,33.4
+Nauta,Iquitos,lancha,bajada,creciente,100,9.08
+Requena,Iquitos,lancha,bajada,vaciante,160,16.42
+Requena,Iquitos,rapido,bajada,vaciante,160,5.25
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,21.53
+Iquitos,Santa Rosa,rapido,bajada,creciente,420,12.23
+Iquitos,Santa Rosa,rapido,bajada,vaciante,420,11.77
+Iquitos,Contamana,rapido,surcada,creciente,580,21.42
+Iquitos,Requena,lancha,surcada,vaciante,160,23.32
+Iquitos,Santa Rosa,lancha,bajada,vaciante,420,40.22
+Iquitos,Pevas,lancha,bajada,creciente,300,29.62
+Iquitos,Indiana,lancha,bajada,creciente,40,5.07
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,32.22
+Indiana,Iquitos,lancha,surcada,creciente,40,6.67
+Iquitos,Nauta,lancha,surcada,creciente,100,15.08
+Iquitos,Santa Rosa,lancha,bajada,vaciante,420,36.05
+Iquitos,Contamana,lancha,surcada,vaciante,580,74.55
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.53
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,25.72
+Nauta,Iquitos,rapido,bajada,creciente,100,3.3
+Nauta,Iquitos,rapido,bajada,creciente,100,10.25
+Iquitos,Nauta,rapido,surcada,creciente,100,3.78
+Iquitos,Yurimaguas,ferry,surcada,vaciante,720,46.2
+Iquitos,Contamana,lancha,surcada,creciente,580,67.85
+Iquitos,Indiana,lancha,bajada,vaciante,40,5.32
+Pevas,Iquitos,lancha,surcada,creciente,300,43.43
+Requena,Iquitos,lancha,bajada,vaciante,160,15.6
+Iquitos,Indiana,lancha,bajada,creciente,40,4.6
+Requena,Iquitos,rapido,bajada,vaciante,160,5.33
+Iquitos,Yurimaguas,rapido,surcada,creciente,720,23.75
+Santa Rosa,Iquitos,rapido,surcada,vaciante,420,16.82
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,57.27
+Iquitos,Nauta,rapido,surcada,creciente,100,3.87
+Iquitos,Yurimaguas,lancha,surcada,vaciante,720,88.2
+Iquitos,Contamana,lancha,surcada,creciente,580,85.48
+Iquitos,Nauta,lancha,surcada,creciente,100,15.22
+Iquitos,Pevas,rapido,bajada,vaciante,300,9.13
+Indiana,Iquitos,lancha,surcada,creciente,40,6.52
+Requena,Iquitos,rapido,bajada,creciente,160,5.28
+Pevas,Iquitos,lancha,surcada,creciente,300,38.58
+Iquitos,Yurimaguas,ferry,surcada,vaciante,720,50.73
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,88.75
+Iquitos,Nauta,lancha,surcada,creciente,100,15.97
+Nauta,Iquitos,lancha,bajada,vaciante,100,10.7
+Iquitos,Santa Rosa,rapido,bajada,creciente,420,11.55
+Santa Rosa,Iquitos,rapido,surcada,creciente,420,15.13
+Iquitos,Yurimaguas,ferry,surcada,creciente,720,55.12
+Iquitos,Santa Rosa,lancha,bajada,creciente,420,33.1
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,44.73
+Iquitos,Requena,lancha,surcada,vaciante,160,21.35
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.8
+Iquitos,Contamana,lancha,surcada,creciente,580,68.3
+Santa Rosa,Iquitos,rapido,surcada,vaciante,420,16.95
+Pevas,Iquitos,rapido,surcada,vaciante,300,10.12
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,55.8
+Santa Rosa,Iquitos,rapido,surcada,creciente,420,15.9
+Requena,Iquitos,lancha,bajada,vaciante,160,15.67
+Requena,Iquitos,rapido,bajada,creciente,160,4.85
+Iquitos,Nauta,rapido,surcada,creciente,100,3.92
+Iquitos,Pevas,rapido,bajada,vaciante,300,8.68
+Iquitos,Santa Rosa,rapido,bajada,creciente,420,12.18
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,100.5
+Iquitos,Indiana,lancha,bajada,vaciante,40,8.98
+Iquitos,Requena,lancha,surcada,creciente,160,21.73
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,25.65
+Santa Rosa,Iquitos,lancha,surcada,vaciante,420,53.85
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,30.72
+Pevas,Iquitos,rapido,surcada,creciente,300,11.43
+Iquitos,Santa Rosa,rapido,bajada,creciente,420,13.48
+Iquitos,Nauta,lancha,surcada,creciente,100,12.97
+Pevas,Iquitos,lancha,surcada,creciente,300,38.98
+Contamana,Iquitos,lancha,bajada,creciente,580,49.05
+Iquitos,Santa Rosa,ferry,bajada,vaciante,420,25.7
+Pevas,Iquitos,rapido,surcada,vaciante,300,10.77
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,55.47
+Pevas,Iquitos,rapido,surcada,vaciante,300,9.97
+Requena,Iquitos,rapido,bajada,vaciante,160,5.57
+Pevas,Iquitos,rapido,surcada,creciente,300,10.65
+Iquitos,Nauta,rapido,surcada,creciente,100,4.22
+Iquitos,Santa Rosa,rapido,bajada,vaciante,420,13.78
+Santa Rosa,Iquitos,lancha,surcada,creciente,420,56.93
+Iquitos,Requena,rapido,surcada,creciente,160,6.0
+Iquitos,Santa Rosa,lancha,bajada,vaciante,420,43.23
+Iquitos,Yurimaguas,rapido,surcada,vaciante,720,22.22
+Iquitos,Contamana,lancha,surcada,vaciante,580,70.43
+Pevas,Iquitos,rapido,surcada,vaciante,300,9.98
+Iquitos,Requena,rapido,surcada,vaciante,160,7.98
+Iquitos,Nauta,lancha,surcada,creciente,100,15.13
+Requena,Iquitos,lancha,bajada,vaciante,160,15.3
+Contamana,Iquitos,lancha,bajada,vaciante,580,53.65
+Santa Rosa,Iquitos,lancha,surcada,vaciante,420,59.95
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,34.83
+Iquitos,Contamana,lancha,surcada,vaciante,580,69.72
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.4
+Contamana,Iquitos,rapido,bajada,creciente,580,13.9
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,29.3
+Yurimaguas,Iquitos,rapido,bajada,creciente,720,21.77
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,18.78
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.97
+Santa Rosa,Iquitos,ferry,surcada,creciente,420,32.5
+Requena,Iquitos,lancha,bajada,vaciante,160,16.77
+Santa Rosa,Iquitos,ferry,surcada,vaciante,420,31.48
+Requena,Iquitos,rapido,bajada,vaciante,160,5.43
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.5
+Yurimaguas,Iquitos,lancha,bajada,creciente,720,73.97
+Pevas,Iquitos,lancha,surcada,vaciante,300,35.47
+Contamana,Iquitos,lancha,bajada,creciente,580,54.33
+Iquitos,Indiana,lancha,bajada,vaciante,40,5.23
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,21.73
+Contamana,Iquitos,rapido,bajada,creciente,580,14.83
+Yurimaguas,Iquitos,ferry,bajada,vaciante,720,39.65
+Requena,Iquitos,rapido,bajada,creciente,160,4.58
+Iquitos,Pevas,lancha,bajada,vaciante,300,27.47
+Iquitos,Nauta,lancha,surcada,creciente,100,15.1
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,23.28
+Yurimaguas,Iquitos,rapido,bajada,vaciante,720,21.32
+Pevas,Iquitos,lancha,surcada,vaciante,300,36.77
+Pevas,Iquitos,lancha,surcada,creciente,300,42.25
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.05
+Iquitos,Contamana,rapido,surcada,vaciante,580,19.3
+Nauta,Iquitos,lancha,bajada,vaciante,100,9.55
+Indiana,Iquitos,lancha,surcada,creciente,40,6.43
+Contamana,Iquitos,lancha,bajada,vaciante,580,46.02
+Contamana,Iquitos,lancha,bajada,creciente,580,55.88
+Santa Rosa,Iquitos,lancha,surcada,vaciante,420,57.58
+Pevas,Iquitos,lancha,surcada,vaciante,300,31.67
+Iquitos,Contamana,lancha,surcada,creciente,580,79.77
+Iquitos,Contamana,lancha,surcada,vaciante,580,81.68
+Iquitos,Yurimaguas,lancha,surcada,vaciante,720,90.3
+Contamana,Iquitos,rapido,bajada,creciente,580,16.83
+Iquitos,Contamana,lancha,surcada,vaciante,580,76.3
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.95
+Iquitos,Yurimaguas,lancha,surcada,creciente,720,104.15
+Iquitos,Santa Rosa,ferry,bajada,creciente,420,21.95
+Iquitos,Pevas,lancha,bajada,creciente,300,27.98
+Santa Rosa,Iquitos,rapido,surcada,creciente,420,14.9
+Iquitos,Indiana,lancha,bajada,vaciante,40,5.63
+Iquitos,Contamana,lancha,surcada,vaciante,580,77.42
+Iquitos,Yurimaguas,ferry,surcada,vaciante,720,63.45
+Iquitos,Nauta,lancha,surcada,creciente,100,13.85
+Iquitos,Contamana,lancha,surcada,creciente,580,76.55
+Iquitos,Yurimaguas,lancha,surcada,vaciante,720,94.92
+Yurimaguas,Iquitos,ferry,bajada,creciente,720,35.95
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.0
+Iquitos,Yurimaguas,rapido,surcada,creciente,720,23.88
+Yurimaguas,Iquitos,lancha,bajada,vaciante,720,63.97
+Requena,Iquitos,lancha,bajada,vaciante,160,15.2
+Iquitos,Yurimaguas,rapido,surcada,creciente,720,25.92
+Santa Rosa,Iquitos,rapido,surcada,vaciante,420,14.38
+Pevas,Iquitos,rapido,surcada,creciente,300,10.9
+Iquitos,Requena,lancha,surcada,vaciante,160,23.55
+Iquitos,Nauta,rapido,surcada,creciente,100,4.28
+Yurimaguas,Iquitos,rapido,bajada,creciente,720,18.25
+Iquitos,Indiana,lancha,bajada,vaciante,40,12.53
+Contamana,Iquitos,lancha,bajada,vaciante,580,54.42
+Iquitos,Santa Rosa,lancha,bajada,creciente,420,38.55
+Pevas,Iquitos,lancha,surcada,creciente,300,34.72
+Indiana,Iquitos,lancha,surcada,vaciante,40,6.97
+Iquitos,Requena,rapido,surcada,vaciante,160,13.73
+Requena,Iquitos,lancha,bajada,vaciante,160,16.7
+Iquitos,Nauta,lancha,surcada,creciente,100,14.3
+Requena,Iquitos,rapido,bajada,vaciante,160,5.33
+Iquitos,Yurimaguas,rapido,surcada,creciente,720,26.55
+Santa Rosa,Iquitos,lancha,surcada,vaciante,420,53.63
+Nauta,Iquitos,lancha,bajada,creciente,100,9.13

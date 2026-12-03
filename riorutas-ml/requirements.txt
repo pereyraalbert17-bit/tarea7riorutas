@@ -1,0 +1,9 @@
+Django>=5.2,<5.3
+djangorestframework>=3.16,<4
+django-cors-headers>=4.7,<5
+tensorflow==2.21.0
+keras==3.13.2
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
+joblib==1.6.0

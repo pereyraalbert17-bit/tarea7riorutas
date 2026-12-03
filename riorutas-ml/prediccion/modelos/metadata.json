@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "mae_test": 1.8689,
+  "mae_base": 18.653,
+  "filas": 420,
+  "filas_prueba": 84,
+  "rutas_entrenamiento": [
+    [
+      "contamana",
+      "iquitos"
+    ],
+    [
+      "indiana",
+      "iquitos"
+    ],
+    [
+      "iquitos",
+      "contamana"
+    ],
+    [
+      "iquitos",
+      "indiana"
+    ],
+    [
+      "iquitos",
+      "nauta"
+    ],
+    [
+      "iquitos",
+      "pevas"
+    ],
+    [
+      "iquitos",
+      "requena"
+    ],
+    [
+      "iquitos",
+      "santa rosa"
+    ],
+    [
+      "iquitos",
+      "yurimaguas"
+    ],
+    [
+      "nauta",
+      "iquitos"
+    ],
+    [
+      "pevas",
+      "iquitos"
+    ],
+    [
+      "requena",
+      "iquitos"
+    ],
+    [
+      "santa rosa",
+      "iquitos"
+    ],
+    [
+      "yurimaguas",
+      "iquitos"
+    ]
+  ]
+}

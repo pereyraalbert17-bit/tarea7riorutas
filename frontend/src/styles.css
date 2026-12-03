@@ -1,0 +1,176 @@
+/* RíoRutas · tema vino y crema */
+:root {
+  --vino-900: #3a0d18;
+  --vino-800: #4f1322;
+  --vino-700: #651a2c;
+  --vino-600: #7b2236;
+  --vino-100: #f3e6e8;
+  --crema-50: #fdfaf3;
+  --crema-100: #f8f1e4;
+  --crema-200: #efe3cd;
+  --crema-300: #dfcdae;
+  --tinta: #2a1a1d;
+  --tinta-suave: #6a5558;
+  --dorado: #a67c37;
+  --error-fondo: #fbe9e7;
+  --error-texto: #8a1c1c;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  font-family: var(--sans);
+  color: var(--tinta);
+  background: var(--crema-100);
+  line-height: 1.55;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+#root { display: contents; }
+
+/* ---------- Cabecera ---------- */
+header {
+  background: var(--vino-800);
+  color: var(--crema-50);
+  border-bottom: 3px solid var(--dorado);
+}
+nav {
+  max-width: 960px;
+  margin: auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+nav a { color: inherit; text-decoration: none; }
+nav a:not(.marca) {
+  font-size: .95rem;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  opacity: .85;
+}
+nav a:not(.marca):hover,
+nav a[aria-current="page"] { opacity: 1; border-bottom-color: var(--dorado); }
+.marca {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: .01em;
+}
+
+/* ---------- Contenido ---------- */
+main { flex: 1; width: 100%; max-width: 800px; margin: 0 auto; padding: 48px 20px 56px; }
+
+.intro { margin-bottom: 28px; }
+.etiqueta-seccion {
+  margin: 0 0 8px;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dorado);
+}
+h1 {
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 2.9rem);
+  line-height: 1.1;
+  letter-spacing: -.02em;
+  color: var(--vino-800);
+}
+.intro p { margin: 0; max-width: 56ch; color: var(--tinta-suave); font-size: 1.05rem; }
+
+.panel {
+  background: var(--crema-50);
+  border: 1px solid var(--crema-300);
+  border-top: 4px solid var(--vino-700);
+  border-radius: 14px;
+  padding: clamp(20px, 4vw, 36px);
+  box-shadow: 0 1px 2px rgba(58, 13, 24, .06), 0 10px 28px rgba(58, 13, 24, .07);
+}
+
+/* ---------- Formulario ---------- */
+fieldset { min-width: 0; border: 0; padding: 0; margin: 0; display: grid; gap: 28px; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.grupo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.grupo h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--crema-300);
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  color: var(--vino-700);
+}
+.grupo .ancho { grid-column: 1 / -1; }
+
+label { display: grid; gap: 6px; font-size: .9rem; font-weight: 600; color: var(--vino-800); }
+input, select, button {
+  width: 100%;
+  min-height: 46px;
+  border-radius: 8px;
+  font: inherit;
+  padding: 8px 12px;
+}
+input, select {
+  border: 1px solid var(--crema-300);
+  background: #fff;
+  color: var(--tinta);
+  font-weight: 400;
+}
+input:hover, select:hover { border-color: var(--vino-600); }
+input:focus-visible, select:focus-visible { border-color: var(--vino-700); }
+
+button {
+  border: 0;
+  background: var(--vino-700);
+  color: var(--crema-50);
+  font-weight: 700;
+  letter-spacing: .02em;
+  cursor: pointer;
+  transition: background .15s ease;
+}
+button:hover { background: var(--vino-800); }
+button:disabled { opacity: .65; cursor: wait; }
+:focus-visible { outline: 3px solid var(--dorado); outline-offset: 2px; }
+
+/* ---------- Resultado y errores ---------- */
+.resultado, .error { margin-top: 24px; border-radius: 10px; padding: 18px 20px; }
+.resultado {
+  background: var(--vino-100);
+  border-left: 5px solid var(--vino-700);
+}
+.resultado .etiqueta {
+  display: block;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--vino-600);
+}
+.resultado strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 6vw, 2.6rem);
+  line-height: 1.15;
+  color: var(--vino-800);
+}
+.resultado p { margin: 8px 0 0; font-size: .92rem; color: var(--tinta); }
+.resultado a { color: var(--vino-700); font-weight: 600; }
+.error { background: var(--error-fondo); color: var(--error-texto); border-left: 5px solid var(--error-texto); }
+
+/* ---------- Pie ---------- */
+footer {
+  background: var(--vino-900);
+  color: var(--crema-200);
+  text-align: center;
+  font-size: .85rem;
+  padding: 18px 20px;
+}
+
+@media (max-width: 560px) {
+  main { padding-top: 28px; }
+  .grupo { grid-template-columns: 1fr; }
+}
