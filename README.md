@@ -144,10 +144,8 @@ Paleta en vino y crema con detalles dorados, títulos en tipografía serif y for
 
 ## Declaración de uso de IA
 
-_Borrador a revisar: cada punto debe reflejar lo que realmente se hizo._
-
-- **Herramienta(s):** Claude (Anthropic).
-- **Para qué la usamos (pasos concretos):** adaptar el diseño del frontend del proyecto base a una paleta vino y crema; escribir el script que genera el dataset simulado `ml/generar_viajes_simulados.py` (reglas de velocidad por embarcación, sentido y temporada); probar el cuaderno y la API con esos datos; explicar la instalación de Python 3.12 y de las herramientas; y redactar este README.
+- **Herramienta(s):** Claude (Anthropic) y GitHub Copilot en VS Code.
+- **Para qué la usé (pasos concretos):** adaptar el diseño del frontend del proyecto base a una paleta vino y crema; escribir el script que genera el dataset simulado `ml/generar_viajes_simulados.py` (reglas de velocidad por embarcación, sentido y temporada); probar el cuaderno y la API con esos datos; explicarme la instalación de Python 3.12 y de las herramientas; redactar este README; y, con Copilot, subir el proyecto a GitHub.
 - **Qué parte del código o del texto vino de la IA:** `frontend/src/styles.css`, el marcado de `frontend/src/pages/EstimarTiempo.jsx` y de `frontend/src/main.jsx`, `ml/generar_viajes_simulados.py`, el aviso de datos simulados del cuaderno y el texto de este README. El proyecto base (API Django, cuaderno de Colab y lógica del formulario) lo entregó el docente.
-- **Cómo verificamos que funcionaba:** ejecutamos el cuaderno completo en Colab con el CSV simulado y comprobamos que el MAE del modelo fuera menor que el del modelo base; levantamos la API con los archivos del modelo y probamos en Postman un viaje válido, datos inválidos y una ruta desconocida; y probamos la página en el navegador con un viaje de surcada y otro de bajada.
-- **Qué cambiamos de lo que propuso:** _(completar con los ajustes propios: colores, textos, cantidad o reglas de los datos simulados, etc.)_
+- **Cómo verifiqué que funcionaba:** ejecuté el cuaderno completo en Colab con el CSV simulado y comprobé que el MAE del modelo fuera menor que el del modelo base; levanté la API con los archivos del modelo y probé en Postman un viaje válido, datos inválidos y una ruta desconocida; y probé la página en el navegador con un viaje de surcada y otro de bajada.
+- **Qué cambié de lo que propuso:** No hice cambios importantes a lo que propuso la IA; revisé el resultado y lo probé yo
